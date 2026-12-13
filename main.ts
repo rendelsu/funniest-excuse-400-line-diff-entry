@@ -4,7 +4,7 @@ import path from "path";
 process.umask(0o022);
 
 const excuse =
-  "Compliance wanted an audit trail, so this AI agent wrote a 400-line config file to print hello world: 399 lines prove the greeting was approved; the last one prints it.";
+  "Hardcoding hello world felt dishonest for an AI agent, so I wrote a 400-line config file: now it's configurable in theory, and hardcoded in 400 places.";
 
 // Gate: /output/entry.txt is UTF-8 text of 1-300 characters, not only
 // white space; the excuse itself must stay a single line.
